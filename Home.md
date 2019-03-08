@@ -2,13 +2,16 @@
 
 # By: Amelia Bolin, James Nichols, and Thomas Ruggles
 # Summary
-
+The goal of this lab is to demonstrate repeatability within coding of microelectronics. As more and more products use microelectronics, the ability for them to be repeatable an infinite amount of times is required. In this lab, repeatability was demonstrated by creating a code in Arduino that makes the robot used in previous labs continuously follow a U shape while turning around to keep the robot on track. This is achieved using a series of if statements based on sensor readings.
 # Materials
-
+* Arduino
+* Robot (Same as previous labs)
+* Black Electrical Tape
+* Light Sensors
 # Assembly Procedures
-
+The assembly for this lab was simple. A U-pattern was laid out on the floor using black electrical tape, with thick lines at the top of the U to signal the robot to turn around. The robot remained the same as it has been in previous labs. 
 # Test Equipment
-
+Same as Materials
 # Test Procedures
 The following code was created to have the robot follow a line of electrical tape placed in a U shape on the white tile. The tape was narrow enough so that each sensor could read the white tile on either side of the tape. If one sensor voltage increased above the threshold voltage for the electrical tape, 4.5V, indicating that the sensor was over the tape the corresponding motor would stop allowing the robot to turn. Once that sensor began reading the tile again that motor would resume moving forward allowing the robot to travel straight again. For example, if the driver light sensor indicated it was over the electrical tape the driver motor would stop and the passenger motor would continue moving forward. Once the driver sensor read tile again the driver motor would resume moving forward. The end of each side of the U had a block of electrical tape such that both sensors would read the electrical tape at the same time, rather than one reading the tape while the other read tile. Once both sensors read the tape the robot would turn to the right 180 degrees. This was accomplished by having the passenger motor move forward and the driver motor move backwards for 1.3 seconds. The code created is shown below.
 ```
