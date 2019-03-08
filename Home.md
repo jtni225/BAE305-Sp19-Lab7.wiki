@@ -65,3 +65,4 @@ void loop() {
 # Test Results
 
 # Discussion
+One of the most difficult parts of this lab was coordinating the motor drivers to work together. At one point, our code was looping and causing one driver to be set "forward" and "reverse" simultaneously, We fixed this by simplifying our code to take advantage of the built in Arduino loop
