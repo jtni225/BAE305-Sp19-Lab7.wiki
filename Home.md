@@ -9,7 +9,7 @@ The goal of this lab is to demonstrate repeatability within coding of microelect
 * Black Electrical Tape
 * Light Sensors
 # Assembly Procedures
-The assembly for this lab was simple. A U-pattern was laid out on the floor using black electrical tape, with thick lines at the top of the U to signal the robot to turn around. The robot remained the same as it has been in previous labs. 
+The assembly for this lab was simple. A U-pattern was laid out on the floor using black electrical tape, with thick lines at the tops of the U to signal the robot to turn around. The robot remained the same as it has been in previous labs. 
 # Test Equipment
 Same as Materials
 # Test Procedures
